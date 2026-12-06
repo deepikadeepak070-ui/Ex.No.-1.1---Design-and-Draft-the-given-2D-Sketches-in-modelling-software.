@@ -10,38 +10,31 @@ To sketch the given drawing with dimensions using fusion 360 tool.
   2. Windows 10
   3. 16 GB of RAM (integrated graphics recommend 2 GB or more)
   4. 2.5 Mbps or faster download; 500 Kbps or faster upload 
-  
-## PROCEDURE
 
-1.	Open new file and then select sketch icon.
-2.	Select the plane for sketching. 
-3.	Use sketching features (line, circle, arc, rectangle, polygon, etc.,) to draw the given sketch
 
-![image](https://user-images.githubusercontent.com/113594316/198206497-ca83d495-119b-45cd-b43d-8ca3ea7e9544.png)
+### **PROCEDURE**
 
-4.	Use sketch modifying features (cut, trim, mirror, move, etc.,) to edit the sketch.
-
-![image](https://user-images.githubusercontent.com/113594316/198206562-68463016-3f32-4a87-aa5b-7a17dd023b31.png)
-
-5.	Use inspect feature to measure the dimensions of sketch.
-
-![image](https://user-images.githubusercontent.com/113594316/198206621-6348e8a3-4bbd-4a1f-96d3-db16fbf933d9.png)
-
-6.	After finishing the sketch use finish sketch option to finalize the sketch.
-
-![image](https://user-images.githubusercontent.com/113594316/198206639-31c4bdb5-b13e-4106-bcf5-125c294aa03e.png)
-
-7.	After finishing the sketch switch to drawing mode to plot the sketch in ISO standard.
-
-![image](https://user-images.githubusercontent.com/113594316/198206697-2e3ead2b-7d1e-436e-bc36-aa2e73c1e78e.png)
-
-![image](https://user-images.githubusercontent.com/113594316/198206721-8ad45462-2675-4be2-964f-621c8fc4490e.png)
-
+1. **Start New Design:** Open **Autodesk Fusion 360** and open a new design file (`Ctrl + N`).
+2. **Set Units:** Verify that the document units are set to **Millimeters (mm)** under *Document Settings*.
+3. **Create Sketch:** Click **Create Sketch** and select the **XY Plane**.
+4. **Draw Central Hub:** Draw the outer central circle of diameter **$\varnothing$66 mm** and an inner construction circle of diameter **$\varnothing$40 mm** at the origin `(0, 0)`.
+5. **Create Internal Splines:** Draw a circle/arc of radius **R6 mm** on the $\varnothing$40 mm construction circle, apply **Circular Pattern** with a quantity of **6**, and trim the overlapping inner segments.
+6. **Draw Bottom Mounting Arm:** Locate a center point **50 mm** (`24 + 26 mm`) vertically below the origin and draw two concentric circles of diameter **$\varnothing$10 mm** and **$\varnothing$20 mm**.
+7. **Draw Left & Right Arms:** Locate center points at **47 mm** left and right from the vertical axis and **26 mm** below the horizontal axis; draw concentric circles of **R7 mm** and **R10 mm** at both centers.
+8. **Connect with Tangent Arcs:** Use **Tangent Arc** (or **Circle** with **Tangent** constraints) to connect the central hub and the three outer arms using **R20 mm** upper/lower arcs and **R10 mm** inner fillets.
+9. **Trim & Constrain:** Use the **Trim (`T`)** tool to remove unwanted construction lines and overlapping curves until a closed profile is formed.
+10. **Verify & Finish Sketch:** Use the **Inspect > Measure** tool to verify all dimensions, then click **Finish Sketch**.
+11. **Draft in ISO Standard:** Switch to the **Drawing Workspace** (*Design > Drawing > From Design*), select the **ISO** standard, place the base view, add centerlines and dimensions, and export the drawing.
 
 ## SKETCHS
 ![image](https://user-images.githubusercontent.com/113594316/198208087-87ed794e-5f1c-4583-82e0-f29699dfc305.png)
 
 ## OUTPUT
+<img width="647" height="397" alt="image" src="https://github.com/user-attachments/assets/3946aa33-9a79-480f-8e9a-56c0fec9bac0" />
+
+
+<img width="720" height="516" alt="image" src="https://github.com/user-attachments/assets/6cf6a13c-3db6-4c51-80ff-098ed9113f0d" />
+
 
 
 ## RESULT
